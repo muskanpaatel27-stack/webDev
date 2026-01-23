@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>   
+    <style>
+    div{
+          height: 400px;
+          width: 300px;
+         border-radius: 20%;
+    }  
+      
+.sky {
+  height: 400px;
+  width: 300px;
+  margin: 5px;
+  background-color: skyblue;
+  position: relative;
+  overflow: hidden;
+}
+
+.sun {
+  height: 200px;
+  width: 200px;
+  background-color: orange;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -50px;
+  left: 50px;
+
+  animation: sunrise 5s linear infinite;
+
+  }
+
+@keyframes sunrise {
+  0% {
+    bottom: -50px;
+    background-color: orange;
+  }
+  50% {
+    bottom: 150px;
+    background-color: yellow;
+  }
+  100% {
+    bottom: -50px;
+    background-color: orange;
+  } 
+} 
+</style>
+</head>
+<body> 
+    <h2>WELCOME TO BALLON FESTIVAL</h2> 
+    <div class="ballon">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.qTqgtGEZcoXNtnHIrqAmaQHaJ6?pid=Api&P=0&h=220">
+    </div>  
+    <img src="https://tse3.mm.bing.net/th/id/OIP.S80crJBlQ1ukZRXcTjMDzAHaE7?pid=Api&P=0&h=220">
+    <div class="sky"></div>
+    <div class="sun"></div> 
+</body>
+</html>
